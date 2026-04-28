@@ -1,4 +1,4 @@
-import { StyleSheet, Text, View, Image } from 'react-native'
+import { StyleSheet, Text, View, Image, TextInput } from 'react-native'
 import React from 'react'
 import Icon from '../assets/icon.png'
 
@@ -11,6 +11,10 @@ const Home = () => {
 
       <View style={styles.card}>
         <Text style={{color: 'white', padding:15}}>Hello, This is a card!</Text>
+      </View>
+
+      <View>
+      <TextInput style={[styles.input]} defaultValue="You can type in me"/>
       </View>
     </View>
   )
@@ -33,4 +37,14 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     boxShadow: '4px 4px 12px rgba(0, 0, 0, 0.35)',
   },
+  input:{
+    borderRadius: 12,
+    borderColor: 'black',
+    borderWidth: 2,
+    marginTop: 12,
+    color: 'rgba(85, 85, 85, 0.66)',
+    paddingBottom: 18,
+    paddingTop: 18,
+    paddingHorizontal: 63
+  }
 })
